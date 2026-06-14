@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBuddy Dashboard</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<button id="menuToggle" class="menu-toggle">☰</button>
+
+<div class="dashboard">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div style="padding:30px 25px 15px;">
+            <div class="logo">MyBuddy</div>
+            <p class="tagline">Your AI wellness companion</p>
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="../html/Home.html">
+                    <img src="../images/Home.jpeg" alt="Home" class="menu-icon">
+                    Buddy Home
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/buddy.html">
+                    <img src="../images/buddy.jpeg" alt="Buddy" class="menu-icon">
+                    Buddy
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/dashboard.html">
+                    <img src="../images/dashboard.jpeg" alt="Dashboard" class="menu-icon">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/mood.html">
+                    <img src="../images/mood.jpeg" alt="Mood" class="menu-icon">
+                    Mood
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/sleep.html">
+                    <img src="../images/sleep.jpeg" alt="Sleep" class="menu-icon">
+                    Sleep
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/activity.html">
+                    <img src="../images/activity.jpeg" alt="Activity" class="menu-icon">
+                    Activity
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/productivity.html">
+                    <img src="../images/productivity.jpeg" alt="Productivity" class="menu-icon">
+                    Productivity
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/journal.html">
+                    <img src="../images/journal.jpeg" alt="Journal" class="menu-icon">
+                    Journal
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer" style="padding:20px; margin-top:auto;">
+
+            <button
+                id="chatBtn"
+                class="btn-primary btn-block">
+                🤖 Chat with Buddy
+            </button>
+
+            <button
+                id="logoutBtn"
+                class="btn-danger btn-block">
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back</p>
+            </div>
+
+            <div>
+                <p id="userEmail">Loading...</p>
+            </div>
+
+        </header>
+
+        <section class="card insights">
+            <h3>🤖 Buddy AI Overview</h3>
+
+            <p id="aiInsight">
+                Analyzing your lifestyle...
+            </p>
+
+            <h4 id="prediction"></h4>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="card stat">
+                <h4>📚 Study Time</h4>
+                <h2 id="studyTime">0h</h2>
+            </div>
+
+            <div class="card stat">
+                <h4>😊 Avg Mood</h4>
+                <h2 id="avgMood">0</h2>
+            </div>
+
+            <div class="card stat">
+                <h4>⚡ Activities</h4>
+                <h2 id="activitiesCount">0</h2>
+            </div>
+
+            <div class="card stat">
+                <h4>🎯 Productivity Score</h4>
+                <h2 id="productivityScore">0</h2>
+            </div>
+
+        </section>
+
+        <section class="card" style="margin-top:20px;">
+
+            <h3>📈 Weekly Performance</h3>
+
+            <canvas id="performanceChart"></canvas>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const menuToggle = document.getElementById("menuToggle");
+    const sidebar = document.getElementById("sidebar");
+
+    menuToggle.addEventListener("click", () => {
+        sidebar.classList.toggle("active");
+    });
+
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>

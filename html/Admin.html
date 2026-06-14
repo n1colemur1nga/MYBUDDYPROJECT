@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myBuddy — Admin</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+
+<div class="gate" id="gate">
+    <div class="spinner"></div>
+    <p>Verifying admin access...</p>
+</div>
+
+
+<div id="adminShell" class="admin-shell">
+
+    
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <h2>myBUDDY</h2>
+            <span>Admin Console</span>
+        </div>
+        <ul class="sidebar-nav">
+            <li>
+                <button class="nav-link active" data-section="overview">
+                    <span class="nav-icon">📊</span> Overview
+                </button>
+            </li>
+            <li>
+                <button class="nav-link" data-section="users">
+                    <span class="nav-icon">👥</span> Users
+                </button>
+            </li>
+            <li>
+                <button class="nav-link" data-section="messages">
+                    <span class="nav-icon">💬</span> Chat Logs
+                </button>
+            </li>
+            <li>
+                <button class="nav-link" data-section="insights">
+                    <span class="nav-icon">🧠</span> AI Insights
+                </button>
+            </li>
+        </ul>
+        <div class="sidebar-footer">
+            <button class="btn-logout" id="logoutBtn">← Sign out</button>
+        </div>
+    </aside>
+
+    
+    <div class="main">
+        <div class="topbar">
+            <h1>Admin Console</h1>
+            <span class="admin-badge" id="adminEmail">admin</span>
+        </div>
+
+        <div class="content">
+
+            
+            <section class="section active" id="section-overview">
+                <p class="section-title">Platform Overview</p>
+                <div class="stat-row">
+                    <div class="stat-card">
+                        <div class="label">Total Users</div>
+                        <div class="value purple" id="statTotalUsers">—</div>
+                        <div class="sub">registered accounts</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="label">Avg Mood Score</div>
+                        <div class="value green" id="statAvgMood">—</div>
+                        <div class="sub">across all users</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="label">Avg Sleep (hrs)</div>
+                        <div class="value yellow" id="statAvgSleep">—</div>
+                        <div class="sub">across all users</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="label">AI Messages</div>
+                        <div class="value purple" id="statMessages">—</div>
+                        <div class="sub">total buddy chats</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="label">Activities Logged</div>
+                        <div class="value green" id="statActivities">—</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="label">Mood Entries</div>
+                        <div class="value yellow" id="statMoodEntries">—</div>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <div class="table-header">
+                        <h3>Recent Signups</h3>
+                        <span class="count-badge" id="recentSignupCount"></span>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Email</th>
+                                <th>User ID</th>
+                                <th>Joined</th>
+                                <th>Role</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recentUsersTable">
+                            <tr class="empty-row"><td colspan="4">Loading...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+         
+            <section class="section" id="section-users">
+                <p class="section-title">User Management</p>
+                <div class="search-bar">
+                    <input type="text" id="userSearch" placeholder="Search by email or user ID…">
+                </div>
+                <div class="table-wrap">
+                    <div class="table-header">
+                        <h3>All Users</h3>
+                        <span class="count-badge" id="userCount"></span>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Email</th>
+                                <th>User ID</th>
+                                <th>Role</th>
+                                <th>Mood Entries</th>
+                                <th>Sleep Logs</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="usersTable">
+                            <tr class="empty-row"><td colspan="6">Loading users...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            
+            <section class="section" id="section-messages">
+                <p class="section-title">Buddy Chat Logs</p>
+                <div class="search-bar">
+                    <input type="text" id="msgSearch" placeholder="Filter by user ID…">
+                </div>
+                <div class="table-wrap">
+                    <div class="table-header">
+                        <h3>All Conversations</h3>
+                        <span class="count-badge" id="msgCount"></span>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Role</th>
+                                <th>Preview</th>
+                                <th>Mood Snap</th>
+                                <th>Sleep Snap</th>
+                                <th>Date</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="messagesTable">
+                            <tr class="empty-row"><td colspan="7">Loading messages...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+           
+            <section class="section" id="section-insights">
+                <p class="section-title">AI-Generated Insights</p>
+                <div class="stat-row">
+                    <div class="stat-card">
+                        <div class="label">Total Insights</div>
+                        <div class="value purple" id="insightTotal">—</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="label">Avg Score</div>
+                        <div class="value green" id="insightAvgScore">—</div>
+                        <div class="sub">mood + sleep sum</div>
+                    </div>
+                </div>
+                <div class="insight-feed" id="insightFeed">
+                    <p class="loading-text">Loading insights...</p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</div>
+
+
+<div class="modal-overlay" id="chatModal">
+    <div class="modal">
+        <div class="modal-head">
+            <h3 id="modalUserLabel">Chat Log</h3>
+            <button class="modal-close" id="closeModal">✕</button>
+        </div>
+        <div class="modal-body">
+            <div class="chat-log" id="chatLog"></div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

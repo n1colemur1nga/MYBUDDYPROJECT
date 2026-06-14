@@ -1,0 +1,240 @@
+body {
+    margin: 0;
+    font-family:  Georgia, 'Times New Roman', Times, serif;
+    background: #f5f7fb;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: white;
+    padding: 20px;
+    border-right: 1px solid #eee;
+}
+
+.logo {
+    color: #2d5af7;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #333;
+}
+
+.tagline {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 16px;
+    color: #475569;
+    font-weight: 600;
+    transition: 0.25s;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    color: #666;
+    transition: 0.2s;
+}
+
+.sidebar li.active {
+    background: #eef2ff;
+    color: #2d5af7;
+    font-weight: bold;
+}
+
+.sidebar li:hover {
+    background: #f3f4f6;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.act-btn {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.act-btn:hover {
+    background: #f9fafb;
+    transform: translateY(-1px);
+}
+
+
+.insights {
+    background: #f0fdf4;
+}
+
+.buddy-icon {
+    width: 40px;
+    height: 40px;
+    background: #22c55e;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.stat-box {
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.stat-box h3 {
+    margin: 5px 0 0;
+}
+
+.green { background: #f0fdf4; }
+.blue { background: #eff6ff; }
+.orange { background: #fff7ed; }
+.purple { background: #faf5ff; }
+
+button {
+    font-family: Arial, sans-serif;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: #2d5af7;
+    color: white;
+    box-shadow: 0 4px 10px rgba(45, 90, 247, 0.2);
+}
+
+.btn-primary:hover {
+    background: #2449d6;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #eef2ff;
+    color: #2d5af7;
+}
+
+.btn-secondary:hover {
+    background: #e0e7ff;
+    transform: translateY(-1px);
+}
+
+.btn-danger {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.btn-danger:hover {
+    background: #fecaca;
+    transform: translateY(-1px);
+}
+
+.btn-block {
+    width: 100%;
+}
+#manualDuration {
+            padding: 10px 14px;
+            font-size: 15px;
+            border: 1px solid #dcdcdc;
+            border-radius: 6px;
+            outline: none;
+            transition: all 0.3s ease;
+            width: 180px;
+            box-sizing: border-box;
+        }
+        #manualDuration:focus {
+            border-color: #4a90e2;
+            box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15);
+        }
+        #logBtn {
+            padding: 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: #4a90e2;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        #logBtn:hover {
+            background-color: #357abd;
+        }
+
+        #logBtn:active {
+            transform: scale(0.98);
+        }
+        .act-btn.selected {
+            border: 2px solid #4bbfbf !important;
+            background-color: rgba(75, 191, 191, 0.1);
+            transform: scale(1.05);
+        }
+        .menu-icon{
+            width: 40px;
+            height: 40px;
+            margin-right:8px;
+            vertical-align:middle;
+        }
+

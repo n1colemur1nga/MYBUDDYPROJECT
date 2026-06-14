@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>myBUDDY Dashboard</title>
+
+    <link rel="stylesheet" href="../css/buddy.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                <h5>my<span>BUDDY</span></h5>
+            </div>
+
+            <p class="tagline">
+                Your AI wellness companion
+            </p>
+
+        </div>
+
+        <ul class="sidebar-menu">
+            <li><a href="../html/Home.html"><img src="../images/Home.jpeg" alt="Home" class="menu-icon">Buddy Home</a></li>
+
+            <li><a href="../html/buddy.html"><img src="../images/buddy.jpeg" alt="Home" class="menu-icon">Buddy </a></li>
+
+            <li><a href="../html/dashboard.html"><img src="../images/dashboard.jpeg" alt="Home" class="menu-icon">Dashboard</a></li>
+
+            <li><a href="../html/mood.html"><img src="../images/mood.jpeg" alt="Home" class="menu-icon">Mood</a></li>
+
+            <li><a href="../html/sleep.html"><img src="../images/sleep.jpeg" alt="Home" class="menu-icon">Sleep</a></li>
+
+           <li><a href="../html/activity.html"><img src="../images/activity.jpeg" alt="Home" class="menu-icon">Activity</a></li>
+
+           <li><a href="../html/productivity.html"><img src="../images/productivity.jpeg" alt="Home" class="menu-icon">Productivity</a></li>
+
+            <li><a href="../html/journal.html"><img src="../images/journal.jpeg" alt="Home" class="menu-icon">Journal</a></li>
+
+        </ul>
+        <div class="sidebar-footer">
+
+            <button
+                id="chatBtn"
+                class="btn-primary btn-block"
+            >
+                🤖 Chat with Buddy
+            </button>
+
+            <button
+                id="logoutBtn"
+                class="btn-danger btn-block"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <div id="chatBox" class="chat-box">
+
+        <div class="chat-header">
+
+            <span>🤖 Buddy AI</span>
+
+            <span
+                id="closeChat"
+                class="close-btn"
+            >
+                ✖
+            </span>
+
+        </div>
+
+        <div
+            id="messages"
+            class="chat-messages"
+        ></div>
+
+        <div class="chat-input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Talk to Buddy..."
+            >
+
+            <button id="sendBtn">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+    <main class="main-content">
+
+        <section class="grid">
+
+            <div class="card">
+
+                <h2 id="welcomeText">
+                    Welcome back!
+                </h2>
+
+                <p class="subtext">
+                    Here is your wellness summary for today
+                </p>
+
+                <div class="stats-grid">
+
+                    <div class="stat-box green">
+
+                        <h3>❤️ Mood</h3>
+
+                        <p id="moodStat">0</p>
+
+                    </div>
+
+                    <div class="stat-box blue">
+
+                        <h3>🌙 Sleep</h3>
+
+                        <p id="sleepStat">0</p>
+
+                    </div>
+
+                    <div class="stat-box orange">
+
+                        <h3>🏃 Activity</h3>
+
+                        <p id="activityStat">0</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="card insights">
+
+                <div class="buddy-icon">
+                    🤖
+                </div>
+
+                <h3>AI Insight</h3>
+
+                <p id="aiInsightText">
+                    Buddy is thinking...
+                </p>
+
+                <button
+                    id="openChatBtn"
+                    class="btn-primary btn-block"
+                >
+                    Start Chatting
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>
+                What would you like to do?
+            </h2>
+
+            <div class="activity-grid">
+                <button
+                    class="act-btn"
+                    onclick="location.href='mood.html'"
+                >❤️ Log Mood
+                </button>
+
+            
+                <button
+                    class="act-btn"
+                    onclick="location.href='sleep.html'"
+                >🌙 Log Sleep
+                </button>
+
+                <button
+                    class="act-btn"
+                    onclick="location.href='activity.html'"
+                >🏃 Log Activity
+                </button>
+
+                <button
+                    class="act-btn"
+                    onclick="location.href='dashboard.html'"
+                >
+                    📊 View Dashboard
+            </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="../js/supabaseClient.js"></script>
+
+<script src="../js/buddy.js"></script>
+
+</body>
+</html>

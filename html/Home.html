@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myBUDDY — Your AI Wellness Companion</title>
+    <link rel="stylesheet" href="../css/Home.css">
+</head>
+<body>
+
+<button class="menu-toggle" id="menuToggle">☰</button>
+
+<div class="layout">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="logo">my<span>BUDDY</span></div>
+            <p class="tagline">Your AI wellness companion</p>
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="../html/Home.html" class="active">
+                    <img src="../images/Home.jpeg" alt="Home" class="menu-icon">
+                    Buddy Home
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/buddy.html">
+                    <img src="../images/buddy.jpeg" alt="Buddy" class="menu-icon">
+                    Buddy
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/dashboard.html">
+                    <img src="../images/dashboard.jpeg" alt="Dashboard" class="menu-icon">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/mood.html">
+                    <img src="../images/mood.jpeg" alt="Mood" class="menu-icon">
+                    Mood
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/sleep.html">
+                    <img src="../images/sleep.jpeg" alt="Sleep" class="menu-icon">
+                    Sleep
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/activity.html">
+                    <img src="../images/activity.jpeg" alt="Activity" class="menu-icon">
+                    Activity
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/productivity.html">
+                    <img src="../images/productivity.jpeg" alt="Productivity" class="menu-icon">
+                    Productivity
+                </a>
+            </li>
+
+            <li>
+                <a href="../html/journal.html">
+                    <img src="../images/journal.jpeg" alt="Journal" class="menu-icon">
+                    Journal
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+            <button class="btn-primary" onclick="window.location.href='../html/buddy.html'">
+                🤖 Chat with Buddy
+            </button>
+            <button class="btn-danger" id="logoutBtn">
+                Logout
+            </button>
+        </div>
+
+    </aside>
+
+    <main class="main">
+
+        <section class="hero">
+            <div class="hero-pulse"></div>
+
+            <div class="hero-eyebrow">AI Wellness Platform</div>
+
+            <h1>
+                The wellness companion
+                <br>that actually
+                <span class="accent">understands you</span>
+            </h1>
+
+            <p>
+                myBUDDY tracks your mood, sleep, activity, and productivity —
+                then uses AI to surface patterns, flag risks, and give you
+                guidance that fits your life, not a generic checklist.
+            </p>
+
+            <div class="hero-actions">
+                <button class="btn-lg primary" onclick="window.location.href='../html/dashboard.html'">
+                    Open Dashboard →
+                </button>
+                <button class="btn-lg ghost" onclick="window.location.href='../html/buddy.html'">
+                    Chat with Buddy
+                </button>
+            </div>
+        </section>
+
+        <div class="stats-strip">
+            <div class="stat-item">
+                <div class="stat-number">6</div>
+                <div class="stat-label">Wellness modules</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">AI companion access</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Personalised insights</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">0</div>
+                <div class="stat-label">Judgement</div>
+            </div>
+        </div>
+
+        <section class="features">
+
+            <div class="section-header">
+                <div class="section-eyebrow">What Buddy tracks</div>
+                <h2>Everything that affects how you feel</h2>
+                <p>Six interconnected modules that give Buddy the full picture of your wellbeing.</p>
+            </div>
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon">😊</div>
+                    <h3>Emotional Wellbeing</h3>
+                    <p>Log how you're feeling and let Buddy identify emotional trends before they become patterns worth worrying about.</p>
+                    <div class="feature-checks">
+                        <div class="check"><span>✓</span> Daily mood logging</div>
+                        <div class="check"><span>✓</span> AI emotional insights</div>
+                        <div class="check"><span>✓</span> Trend visualisation</div>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌙</div>
+                    <h3>Sleep Quality</h3>
+                    <p>Track sleep duration and consistency. Buddy connects your rest patterns to your mood and productivity scores.</p>
+                    <div class="feature-checks">
+                        <div class="check"><span>✓</span> Sleep duration tracking</div>
+                        <div class="check"><span>✓</span> Rest pattern analysis</div>
+                        <div class="check"><span>✓</span> Recovery recommendations</div>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🏃</div>
+                    <h3>Physical Activity</h3>
+                    <p>Log workouts and movement. See how activity levels influence your energy, focus, and emotional state over time.</p>
+                    <div class="feature-checks">
+                        <div class="check"><span>✓</span> Calorie & activity logging</div>
+                        <div class="check"><span>✓</span> Energy correlation tracking</div>
+                        <div class="check"><span>✓</span> Weekly progress view</div>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Productivity</h3>
+                    <p>Track study and focus time. Buddy identifies when you're most productive and what conditions make it happen.</p>
+                    <div class="feature-checks">
+                        <div class="check"><span>✓</span> Study time logging</div>
+                        <div class="check"><span>✓</span> Productivity scoring</div>
+                        <div class="check"><span>✓</span> Focus pattern insights</div>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📓</div>
+                    <h3>Journalling</h3>
+                    <p>Write freely and let Buddy read between the lines — surfacing themes, moods, and growth you might not notice yourself.</p>
+                    <div class="feature-checks">
+                        <div class="check"><span>✓</span> Private journal entries</div>
+                        <div class="check"><span>✓</span> AI theme detection</div>
+                        <div class="check"><span>✓</span> Reflection prompts</div>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Chat</h3>
+                    <p>Talk to Buddy any time. It already knows your data — so conversations feel grounded, not generic.</p>
+                    <div class="feature-checks">
+                        <div class="check"><span>✓</span> Context-aware responses</div>
+                        <div class="check"><span>✓</span> Personalised advice</div>
+                        <div class="check"><span>✓</span> Available 24/7</div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="how">
+
+            <div class="section-header">
+                <div class="section-eyebrow">How it works</div>
+                <h2>Simple to use, smart underneath</h2>
+                <p>Three steps from sign-up to personalised wellness guidance.</p>
+            </div>
+
+            <div class="steps">
+
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>Log your day</h3>
+                    <p>Take 60 seconds to record your mood, sleep, and activity. The more you log, the smarter Buddy gets about your patterns.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>Buddy analyses</h3>
+                    <p>Behind the scenes, Buddy connects the dots — spotting correlations between your sleep, mood, activity, and focus levels.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>Get real guidance</h3>
+                    <p>Ask Buddy anything, or check your dashboard for insights. Advice is always based on your actual data, not generic wellness tips.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="cta-section">
+            <h2>Ready to understand yourself better?</h2>
+            <p>Start logging today. Buddy gets smarter with every entry.</p>
+            <button class="btn-lg primary" onclick="window.location.href='../html/dashboard.html'">
+                Go to Dashboard →
+            </button>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-brand">my<span>BUDDY</span></div>
+            <div class="footer-note">Your AI companion for a healthier, happier, and more productive life.</div>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/Home.js"></script>
+
+
+</body>
+</html>

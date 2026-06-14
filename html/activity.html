@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBuddy Activity Tracker</title>
+    <link rel="stylesheet" href="../css/activity.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+   
+    <aside class="sidebar">
+        <div>
+
+            <div class="logo">
+                my<span>BUDDY</span>
+            </div>
+
+            <p class="tagline">
+                Your AI wellness companion
+            </p>
+
+        </div>
+
+        <ul class="sidebar-menu">
+            <li><a href="../html/Home.html"><img src="../images/Home.jpeg" alt="Home" class="menu-icon">Buddy Home</a></li>
+
+            <li><a href="../html/buddy.html"><img src="../images/buddy.jpeg" alt="Home" class="menu-icon">Buddy </a></li>
+
+            <li><a href="../html/dashboard.html"><img src="../images/dashboard.jpeg" alt="Home" class="menu-icon">Dashboard</a></li>
+
+            <li><a href="../html/mood.html"><img src="../images/mood.jpeg" alt="Home" class="menu-icon">Mood</a></li>
+
+            <li><a href="../html/sleep.html"><img src="../images/sleep.jpeg" alt="Home" class="menu-icon">Sleep</a></li>
+
+           <li><a href="../html/activity.html"><img src="../images/activity.jpeg" alt="Home" class="menu-icon">Activity</a></li>
+
+           <li><a href="../html/productivity.html"><img src="../images/productivity.jpeg" alt="Home" class="menu-icon">Productivity</a></li>
+
+            <li><a href="../html/journal.html"><img src="../images/journal.jpeg" alt="Home" class="menu-icon">Journal</a></li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+                <button
+                id="chatBtn"
+                class="btn-primary btn-block"
+            >
+                🤖 Chat with Buddy
+            </button>
+           
+
+            <button
+                id="logoutBtn"
+                class="btn-danger btn-block"
+            >
+                Logout
+            </button>
+
+        </div>
+
+
+    </aside>
+
+  
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Activity Tracker</h1>
+                <p>Track your physical activities and workouts</p>
+            </div>
+        </header>
+
+        <div class="grid">
+
+            <section class="card">
+                <h2>Log Activity</h2>
+
+                <div class="activity-grid">
+
+                    <button class="act-btn" data-activity="Walking">🚶 Walking</button>
+                    <button class="act-btn" data-activity="Running">🏃 Running</button>
+                    <button class="act-btn" data-activity="Gym">🏋️ Gym</button>
+                    <button class="act-btn" data-activity="Cycling">🚴 Cycling</button>
+                    <button class="act-btn" data-activity="Yoga">🧘 Yoga</button>
+                    <button class="act-btn" data-activity="Swimming">🏊 Swimming</button>
+
+                </div>
+
+                <div style="margin-top:10px;">
+                    <input type="number" id="manualDuration" placeholder="Enter duration (minutes)">
+                    <button id="logBtn">Log Activity</button>
+                </div>
+            </section>
+
+            
+            <section class="card insights">
+                <div class="insight-header">
+                    <div class="buddy-icon">B</div>
+                    <h3>Buddy Insights</h3>
+                </div>
+
+                <p id="insightText">
+                    You're more active on weekdays! Try adding weekend consistency.
+                </p>
+
+                <button class="ask-btn">Ask Buddy</button>
+            </section>
+
+            
+            <section class="card stats">
+                <h2>This Week</h2>
+
+                <div class="stats-grid">
+                    <div class="stat-box green">
+                        <span>Activities</span>
+                        <h3 id="activitiesCount">0</h3>
+                    </div>
+
+                    <div class="stat-box blue">
+                        <span>Duration</span>
+                        <h3 id="duration">0h</h3>
+                    </div>
+
+                    <div class="stat-box orange">
+                        <span>Calories</span>
+                        <h3 id="calories">0</h3>
+                    </div>
+
+                    <div class="stat-box purple">
+                        <span>Intensity</span>
+                        <h3>Moderate</h3>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+        <section class="card">
+            <h3>📈 Weekly Performance</h3>
+            <canvas id="performanceChart"></canvas>
+        </section>
+    </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/activity.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBuddy Mood Tracker</title>
+    <link rel="stylesheet" href="../css/mood.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+   <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                my<span>BUDDY</span>
+            </div>
+
+            <p class="tagline">
+                Your AI wellness companion
+            </p>
+
+        </div>
+
+        <ul class="sidebar-menu">
+            <li><a href="../html/Home.html"><img src="../images/Home.jpeg" alt="Home" class="menu-icon">Buddy Home</a></li>
+
+            <li><a href="../html/buddy.html"><img src="../images/buddy.jpeg" alt="Home" class="menu-icon">Buddy </a></li>
+
+            <li><a href="../html/dashboard.html"><img src="../images/dashboard.jpeg" alt="Home" class="menu-icon">Dashboard</a></li>
+
+            <li><a href="../html/mood.html"><img src="../images/mood.jpeg" alt="Home" class="menu-icon">Mood</a></li>
+
+            <li><a href="../html/sleep.html"><img src="../images/sleep.jpeg" alt="Home" class="menu-icon">Sleep</a></li>
+
+           <li><a href="../html/activity.html"><img src="../images/activity.jpeg" alt="Home" class="menu-icon">Activity</a></li>
+
+           <li><a href="../html/productivity.html"><img src="../images/productivity.jpeg" alt="Home" class="menu-icon">Productivity</a></li>
+
+            <li><a href="../html/productivity.html"><img src="../images/journal.jpeg" alt="Home" class="menu-icon">Journal</a></li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <button
+                id="chatBtn"
+                class="btn-primary btn-block"
+            >
+                🤖 Chat with Buddy
+            </button>
+
+            <button
+                id="logoutBtn"
+                class="btn-danger btn-block"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    
+    <main class="main-content">
+
+        <header class="topbar">
+            <h1>Mood Tracker</h1>
+            <p>AI-powered emotional insights</p>
+        </header>
+
+        <div class="grid">
+
+          
+            <section class="card insights">
+                <h3>🤖 Buddy AI Insights</h3>
+                <p id="insightText">Analyzing your mood patterns...</p>
+            </section>
+
+            
+            
+            <section class="card">
+                <h2>How are you feeling?</h2>
+
+                <div class="mood-grid">
+                    <button class="mood-btn" data-mood="Great">🤩 Great</button>
+                    <button class="mood-btn" data-mood="Happy">😊 Happy</button>
+                    <button class="mood-btn" data-mood="Neutral">😐 Neutral</button>
+                    <button class="mood-btn" data-mood="Sad">😔 Sad</button>
+                    <button class="mood-btn" data-mood="Stressed">😖 Stressed</button>
+                    <button class="mood-btn" data-mood="Anxious">😰 Anxious</button>
+                </div>
+
+                <button id="logMoodBtn">❤️Log Mood</button>
+            </section>
+
+        </div>
+        <section class="card">
+            <h3>📈 Mood Trend</h3>
+            <canvas id="performanceChart"></canvas>
+        </section>
+         <section class="card">
+                <h2>Mood History</h2>
+                <div id="historyLog"></div>
+            </section>
+
+        <section class="card" style="margin-top:20px;">
+            <h3>🥧 Mood Distribution</h3>
+            <canvas id="moodDistributionChart"></canvas>
+        </section>
+    </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/mood.js"></script>
+
+</body>
+</html>

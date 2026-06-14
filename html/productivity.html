@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBuddy Productivity AI</title>
+    <link rel="stylesheet" href="../css/productivity.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    
+    <aside class="sidebar">
+        <div>
+
+            <div class="logo">
+                my<span>BUDDY</span>
+            </div>
+
+            <p class="tagline">
+                Your AI wellness companion
+            </p>
+
+        </div>
+
+        <ul class="sidebar-menu">
+            <li><a href="../html/Home.html"><img src="../images/Home.jpeg" alt="Home" class="menu-icon">Buddy Home</a></li>
+
+            <li><a href="../html/buddy.html"><img src="../images/buddy.jpeg" alt="Home" class="menu-icon">Buddy </a></li>
+
+            <li><a href="../html/dashboard.html"><img src="../images/dashboard.jpeg" alt="Home" class="menu-icon">Dashboard</a></li>
+
+            <li><a href="../html/mood.html"><img src="../images/mood.jpeg" alt="Home" class="menu-icon">Mood</a></li>
+
+            <li><a href="../html/sleep.html"><img src="../images/sleep.jpeg" alt="Home" class="menu-icon">Sleep</a></li>
+
+           <li><a href="../html/activity.html"><img src="../images/activity.jpeg" alt="Home" class="menu-icon">Activity</a></li>
+
+           <li><a href="../html/productivity.html"><img src="../images/productivity.jpeg" alt="Home" class="menu-icon">Productivity</a></li>
+
+            <li><a href="../html/journal.html"><img src="../images/journal.jpeg" alt="Home" class="menu-icon">Journal</a></li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <button
+                id="chatBtn"
+                class="btn-primary btn-block"
+            >
+                🤖 Chat with Buddy
+            </button>
+
+            <button
+                id="logoutBtn"
+                class="btn-danger btn-block"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    
+    <main class="main-content">
+
+        <header class="topbar">
+            <h1>Productivity & Academic Tracker</h1>
+            <p>AI-powered study insights</p>
+        </header>
+
+        <div class="grid">
+
+        
+            <section class="card insights">
+                <h3>🤖 Buddy AI Insights</h3>
+                <p id="insightText">Analyzing your behavior...</p>
+                <button class="ask-btn">Ask Buddy</button>
+            </section>
+
+            
+            <section class="card stats">
+                <h2>This Week</h2>
+
+                <div class="stats-grid">
+                    <div class="stat-box blue">
+                        <span>Study Time</span>
+                        <h3 id="studyTime">0h</h3>
+                    </div>
+
+                    <div class="stat-box green">
+                        <span>Avg Focus</span>
+                        <h3 id="focusScore">0</h3>
+                    </div>
+
+                    <div class="stat-box purple">
+                        <span>Sessions</span>
+                        <h3 id="sessions">0</h3>
+                    </div>
+
+                    <div class="stat-box orange">
+                        <span>Tasks Done</span>
+                        <h3 id="tasksDone">0</h3>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="card">
+                <h2>Log Study Session</h2>
+
+                <input type="text" id="subject" placeholder="Subject">
+                <input type="number" id="duration" placeholder="Duration (minutes)">
+                <input type="number" id="focus" placeholder="Focus (1-10)">
+                
+                <button id="logStudyBtn">Log Session</button>
+            </section>
+
+        
+            <section class="card">
+                <h2>Academic Tasks</h2>
+
+                <input type="text" id="taskInput" placeholder="Enter task">
+                <button id="addTaskBtn">Add Task</button>
+
+                <ul id="taskList"></ul>
+            </section>
+
+        </div>
+        <section class="card">
+            <h3>📈 Weekly Performance</h3>
+            <canvas id="performanceChart"></canvas>
+        </section>
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/productivity.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Journal</title>
+    
+    <link rel="stylesheet" href="../css/journal.css">
+</head>
+<body>
+
+    <main class="journal-page">
+        
+        <header class="journal-header">
+            <div class="title-group">
+                <a href="../html/dashboard.html" style="text-decoration: none; color: inherit;">
+                    <h1>Daily Reflection</h1>
+                </a>
+
+            </div>
+            <div class="journal-date">May 19, 2026</div>
+        </header>
+
+        
+        <section class="reflection-pane">
+            <div class="section-label">Any thoughts?</div>
+            <textarea class="lined-textarea" placeholder="Start writing your thoughts here..."></textarea>
+        </section>
+
+        
+        <section class="gratitude-pane">
+            <div>
+                <h2>Gratitude</h2>
+                <div class="section-label" style="margin-bottom: 0;">Key takeaways for the day</div>
+                
+                <ol class="gratitude-list">
+                    <li class="gratitude-item">
+                        <span class="gratitude-number">1.</span>
+                        <input type="text" class="gratitude-input" placeholder="...">
+                    </li>
+                    <li class="gratitude-item">
+                        <span class="gratitude-number">2.</span>
+                        <input type="text" class="gratitude-input" placeholder="...">
+                    </li>
+                    <li class="gratitude-item">
+                        <span class="gratitude-number">3.</span>
+                        <input type="text" class="gratitude-input" placeholder="...">
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+    
+        <footer class="action-row">
+            <button class="btn-save" type="button">Save Entry</button>
+        </footer>
+    </main>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Journal — myBUDDY</title>
+    <link rel="stylesheet" href="../css/journal.css">
+</head>
+<body>
+
+<button class="menu-toggle" id="menuToggle">☰</button>
+
+<div class="layout">
+
+   
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="logo">my<span>BUDDY</span></div>
+            <p class="tagline">Your AI wellness companion</p>
+        </div>
+
+        <ul class="sidebar-menu">
+            <li><a href="../html/Home.html"><img src="../images/Home.jpeg" alt="Home" class="menu-icon">Buddy Home</a></li>
+            <li><a href="../html/buddy.html"><img src="../images/buddy.jpeg" alt="Buddy" class="menu-icon">Buddy</a></li>
+            <li><a href="../html/dashboard.html"><img src="../images/dashboard.jpeg" alt="Dashboard" class="menu-icon">Dashboard</a></li>
+            <li><a href="../html/mood.html"><img src="../images/mood.jpeg" alt="Mood" class="menu-icon">Mood</a></li>
+            <li><a href="../html/sleep.html"><img src="../images/sleep.jpeg" alt="Sleep" class="menu-icon">Sleep</a></li>
+            <li><a href="../html/activity.html"><img src="../images/activity.jpeg" alt="Activity" class="menu-icon">Activity</a></li>
+            <li><a href="../html/productivity.html"><img src="../images/productivity.jpeg" alt="Productivity" class="menu-icon">Productivity</a></li>
+            <li><a href="../html/journal.html" class="active"><img src="../images/journal.jpeg" alt="Journal" class="menu-icon">Journal</a></li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <button class="btn-primary" onclick="window.location.href='../html/buddy.html'">🤖 Chat with Buddy</button>
+            <button class="btn-danger" id="logoutBtn">Logout</button>
+        </div>
+
+    </aside>
+
+    
+    <main class="main">
+
+       
+        <div class="topbar">
+            <div class="topbar-left">
+                <h1>Daily Reflection</h1>
+                <p id="journalDate">Loading date...</p>
+            </div>
+            <div class="topbar-right">
+                <button class="btn-save" id="saveBtn" type="button">Save Entry</button>
+            </div>
+        </div>
+
+        
+        <div class="buddy-panel">
+            <div class="buddy-avatar">🤖</div>
+            <div class="buddy-panel-content">
+                <h4>Buddy AI — Journal Insights</h4>
+                <p id="buddyInsight">Write something in your journal and click "Analyse" — Buddy will reflect on what you've written and offer a thoughtful perspective.</p>
+            </div>
+            <button class="btn-analyse" id="analyseBtn" type="button">Analyse ✦</button>
+        </div>
+
+        
+        <div class="journal-grid">
+
+            
+            <div class="writing-pane">
+                <div class="section-label">Any thoughts?</div>
+                <textarea
+                    class="lined-textarea"
+                    id="journalText"
+                    placeholder="Start writing your thoughts here..."
+                ></textarea>
+                <div class="char-count"><span id="charCount">0</span> characters</div>
+            </div>
+
+            <div class="right-col">
+
+                
+                <div class="mood-pane">
+                    <h4>Today's mood</h4>
+                    <div class="mood-buttons">
+                        <button class="mood-btn" data-mood="Great">🤩 Great</button>
+                        <button class="mood-btn" data-mood="Happy">😊 Happy</button>
+                        <button class="mood-btn" data-mood="Neutral">😐 Neutral</button>
+                        <button class="mood-btn" data-mood="Sad">😔 Sad</button>
+                        <button class="mood-btn" data-mood="Stressed">😖 Stressed</button>
+                        <button class="mood-btn" data-mood="Anxious">😰 Anxious</button>
+                    </div>
+                </div>
+
+                
+                <div class="gratitude-pane">
+                    <h2>Gratitude</h2>
+                    <div class="section-label" style="margin-bottom:0;">Key takeaways for today</div>
+                    <ol class="gratitude-list">
+                        <li class="gratitude-item">
+                            <span class="gratitude-number">1.</span>
+                            <input type="text" class="gratitude-input" id="g1" placeholder="I'm grateful for...">
+                        </li>
+                        <li class="gratitude-item">
+                            <span class="gratitude-number">2.</span>
+                            <input type="text" class="gratitude-input" id="g2" placeholder="Something that went well...">
+                        </li>
+                        <li class="gratitude-item">
+                            <span class="gratitude-number">3.</span>
+                            <input type="text" class="gratitude-input" id="g3" placeholder="One thing I learned...">
+                        </li>
+                    </ol>
+                </div>
+
+            </div>
+        </div>
+
+       
+        <div class="past-entries">
+            <h3>Past entries</h3>
+            <div class="entries-list" id="entriesList">
+                <p class="entries-empty">No past entries yet. Save your first one above.</p>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/journal.js"></script>
+
+</body>
+</html>

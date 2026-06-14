@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBuddy Sleep Tracker</title>
+    <link rel="stylesheet" href="../css/sleep.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+   
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                my<span>BUDDY</span>
+            </div>
+            <b><p>Hello, Buddy❤️!</p></b>
+            <p class="tagline">
+                Your AI wellness companion
+            </p>
+
+        </div>
+
+         <ul class="sidebar-menu">
+            <li><a href="../html/Home.html"><img src="../images/Home.jpeg" alt="Home" class="menu-icon">Buddy Home</a></li>
+
+            <li><a href="../html/buddy.html"><img src="../images/buddy.jpeg" alt="Home" class="menu-icon">Buddy </a></li>
+
+            <li><a href="../html/dashboard.html"><img src="../images/dashboard.jpeg" alt="Home" class="menu-icon">Dashboard</a></li>
+
+            <li><a href="../html/mood.html"><img src="../images/mood.jpeg" alt="Home" class="menu-icon">Mood</a></li>
+
+            <li><a href="../html/sleep.html"><img src="../images/sleep.jpeg" alt="Home" class="menu-icon">Sleep</a></li>
+
+           <li><a href="../html/activity.html"><img src="../images/activity.jpeg" alt="Home" class="menu-icon">Activity</a></li>
+
+           <li><a href="../html/productivity.html"><img src="../images/productivity.jpeg" alt="Home" class="menu-icon">Productivity</a></li>
+
+            <li><a href="../html/productivity.html"><img src="../images/journal.jpeg" alt="Home" class="menu-icon">Journal</a></li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <button
+                id="chatBtn"
+                class="btn-primary btn-block"
+            >
+                🤖 Chat with Buddy
+            </button>
+
+            <button
+                id="logoutBtn"
+                class="btn-danger btn-block"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+   
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Sleep Tracker</h1>
+                <p>Track your sleep patterns and quality</p>
+            </div>
+        </header>
+
+        <div class="grid">
+
+            
+            <section class="card">
+                <h2>Log Sleep🌙</h2>
+
+                <label>Bedtime🌚</label>
+                <input type="time" id="bedtime">
+
+                <label>Wake Time🌞</label>
+                <input type="time" id="wakeTime">
+
+                <div style="margin-top:10px;">
+                    <strong>Total:</strong> <span id="totalSleep">0h 0m</span>
+                </div>
+
+                <div style="margin-top:15px;">
+                    <input type="range" id="quality" min="1" max="10" value="5">
+                    <p>Quality: <span id="qualityValue">5</span>/10</p>
+                </div>
+
+                <textarea id="notes" placeholder="Notes..."></textarea>
+
+                <button id="logSleepBtn">Log Sleep</button>
+            </section>
+
+            
+            <section class="card insights">
+                <div class="insight-header">
+                    <div class="buddy-icon">B</div>
+                    <h3>Buddy Insights</h3>
+                </div>
+
+                <p id="sleepInsight">
+                    Your sleep insights will appear here.
+                </p>
+
+                <button class="ask-btn">Ask Buddy</button>
+            </section>
+
+           
+            <section class="card stats">
+                <h2>This Week</h2>
+
+                <div class="stats-grid">
+                    <div class="stat-box green">
+                        <span>Logs</span>
+                        <h3 id="sleepCount">0</h3>
+                    </div>
+
+                    <div class="stat-box blue">
+                        <span>Avg Sleep</span>
+                        <h3 id="avgSleep">0h</h3>
+                    </div>
+
+                    <div class="stat-box orange">
+                        <span>Quality</span>
+                        <h3 id="avgQuality">0</h3>
+                    </div>
+
+                    <div class="stat-box purple">
+                        <span>Consistency</span>
+                        <h3>Stable</h3>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+        <section class="card">
+            <h3>📈 Weekly Performance</h3>
+            <canvas id="performanceChart"></canvas>
+        </section>
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabaseClient.js"></script>
+<script src="../js/sleep.js"></script>
+</body>
+</html>
